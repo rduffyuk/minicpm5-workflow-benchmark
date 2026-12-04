@@ -1,0 +1,15 @@
+{
+  "schema": "vw2437-github-package/v1",
+  "files": {
+    "CITATION.cff": "eb59d615c4bb4dd1aeb411c82fa8547b924b1c76226017c72b3ad735dd5578e3",
+    "LICENSE-CODE.txt": "10071a398585e3e9e9774097d6928f1324daedbc774e7068f59c479f34aa2c07",
+    "LICENSE-CONTENT.md": "93523e7ebc6a8d2c76405380b61399276fae4e6358c854d18d87980616a64f62",
+    "README.md": "e1e546438e7b7b86d3dc608a74ccd197167fb388bcf46e6bf58a723e2e8ffdd8",
+    "figures/pipeline-attempts.svg": "3be3b086b9334b24c7c0c70c9e21fc1da59803039a0f88c918a19a09ac6c07e7",
+    "figures/verdict-outcomes.svg": "f2a4499ceeabe74b764527cc870c99974571bd97b6aad2912da28c19a9812e08",
+    "results/posthoc-results.json": "93159a0d4cbe4773c03c49b25541b33c4de30b8c9371e7e2ab2129455ea66bed",
+    "results/results.csv": "649734e9d015b003766186bc2c978dfcea8725cf0799744ff412e98f1d323591",
+    "results/verdict-summary.json": "23844556b2f27f46ac82dbe11366979d2787c6bf4e5491af48cae8e0a98a34ed",
+    "verify_package.py": "a0d5d14b398977f9533dd6a5d6dccb380d3017e5c7de5f4ace8bfc1534306814"
+  }
+}

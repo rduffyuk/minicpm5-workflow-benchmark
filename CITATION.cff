@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+message: "If you cite this workflow benchmark package, please use these metadata."
+title: "MiniCPM5-15B-A2.5B vs Qwen3.6-35B-A3B Workflow Qualification Benchmark (VW-2437)"
+authors:
+  - family-names: Duffy
+    given-names: Ryan
+date-released: 2026-12-04
+license: CC-BY-4.0
